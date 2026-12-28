@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const SITE_URL =
-  process.env.NEXT_PUBLIC_SITE_URL ?? "https://08-zustand.vercel.app";
+  process.env.NEXT_PUBLIC_SITE_URL ?? "https://08-zustand-five-flame.vercel.app";
 
 const OG_IMAGE_URL =
   "https://ac.goit.global/fullstack/react/notehub-og-meta.jpg";
