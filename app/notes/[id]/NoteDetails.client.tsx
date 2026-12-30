@@ -2,7 +2,7 @@
 
 import { useParams } from "next/navigation";
 import { useQuery } from "@tanstack/react-query";
-import { fetchNoteById } from "@/lib/api/notes";
+import { fetchNoteById } from "@/lib/api";
 import styles from "./NoteDetails.module.css";
 
 const toDateLabel = (isoDate: string): string => isoDate.split("T")[0];
